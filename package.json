@@ -31,7 +31,7 @@
     "fast-fuzzy": "1.11.2",
     "framer-motion": "7.6.12",
     "jmes-contracts": "git+https://github.com/blockheist/jmes-contracts.git",
-    "next": "12.2.5",
+    "next": "16.1.7",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "react-icons": "4.6.0",
